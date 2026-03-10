@@ -1,31 +1,32 @@
-![App Brewery Banner](https://github.com/londonappbrewery/Images/blob/master/AppBreweryBanner.png)
+# 🎲 Dicee – Reactive State Management & Infrastructure Hardening
 
+Ein modernes Flutter-Projekt zur Demonstration von reaktivem State Management und einer gehärteten Build-Infrastruktur.
 
-# Dicee 🎲
+## 🚀 Technische Highlights
 
-## Our Goal
+Dieses Projekt geht über die Standard-Bootcamp-Lösungen hinaus und wurde nach professionellen Enterprise-Maßstäben optimiert:
 
-The objective of this tutorial is to introduce you to the core programming concepts that will form the foundation of most of the apps you’ll build in the future. This app will teach you how to make apps with functionality using setState() inside Stateful Flutter widgets.
+- **Reaktives State Management:** Implementierung von `setState()` zur dynamischen Steuerung der UI-Zustände.
+- **Infrastructure Hardening:** Migration auf **Gradle 8.7** und **Kotlin 2.1**, um maximale Build-Performance und Kompatibilität mit dem Android-Ökosystem von 2026 zu gewährleisten.
+- **Clean Architecture Principles:** Strikte Trennung von Geschäftslogik (Würfel-Algorithmus) und UI-Widgets durch zentrale Funktionen (DRY-Prinzip).
 
+## 🛠 Tech Stack
 
-## What you will create
+- **Framework:** Flutter (Latest Stable)
+- **Language:** Dart
+- **Build-System:** Gradle 8.7 (Wrapper)
+- **Kotlin Integration:** Version 2.1
+- **IDE:** Android Studio (Professional Workflow)
 
-We’re going to make a Las Vegas dice app. You can make the die roll at the press of a button. With this app in your pocket, you’ll be able to settle any score on the go!
+## 💡 Lessons Learned & Architecture
 
-![Finished App](https://github.com/londonappbrewery/Images/blob/master/dicee-demo.gif)
+Während der Entwicklung wurde besonderer Wert auf die Wartbarkeit des Codes gelegt:
+- **Zufallsgenerierung:** Mathematisch korrekte Transformation von 0-basierten Indizes auf 1-basierte Würfelwerte (`Random().nextInt(6) + 1`).
+- **Synchronisation:** Effiziente Kopplung mehrerer UI-Elemente an eine zentrale Logik-Einheit zur Vermeidung von Code-Redundanz.
 
-## What you will learn
+## 📈 Business Context
 
-- How to use Flutter stateless widgets to design the user interface.
-- How to use Flutter stateful widgets to update the user interface.
-- How to change the properties of various widgets.
-- How to use onPressed listeners to detect when buttons are pressed.
-- How to use setState to mark the widget tree as dirty and requiring update on the next render.
-- How to use Expanded to make widgets adapt to screen dimensions.
-- Understand and use string interpolation.
-- Learn about basic dart programming concepts such as data types and functions.
-- Code and use gesture controls.
+Dieses Repository dient als Nachweis für die Fähigkeit, bestehende App-Konzepte nicht nur funktional umzusetzen, sondern auch technisch zu härten ("Infrastructure Maintenance"). Ideal für Troubleshooting-Einsätze und MVP-Entwicklungen.
 
->This is a companion project to The App Brewery's Complete Flutter Development Bootcamp, check out the full course at [www.appbrewery.co](https://www.appbrewery.co/)
-
-![End Banner](https://github.com/londonappbrewery/Images/blob/master/readme-end-banner.png)
+---
+*Entwickelt mit Präzision und Fokus auf Systemstabilität.*
